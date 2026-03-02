@@ -1,4 +1,4 @@
-package main.java.com.example.order_service;
+package com.example.order_service;
 
 import org.springframework.web.bind.annotation.*;
 import org.springframework.http.ResponseEntity;
